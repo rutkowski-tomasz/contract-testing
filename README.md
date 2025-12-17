@@ -1,6 +1,6 @@
 # 🤝 contract-testing
 
-A **full-stack** sample project showcasing **consumer-driven contract testing** with **Pact** between a **React + TypeScript** frontend and a **.NET 9.0 API**.
+A **full-stack** sample project showcasing **consumer-driven contract testing** with **Pact** between a **React + TypeScript** frontend and a **.NET 10.0 API**.
 
 ## 🏗 Architecture
 - **Frontend**: React + TypeScript + Vite  
